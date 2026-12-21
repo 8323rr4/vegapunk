@@ -1,8 +1,8 @@
-<a href="https://tiagocardosobezerra.github.io/vegapunk/"><img width="100%" alt="Vegapunk doesn't guess. It knows. Ask in Portuguese and get T-SQL with your database’s real names. In the animation, a request sweeps the map of the fictional test database (192 tables, 246 links), highlights F_FUNCIONARIO and F_CARGO and stamps the proven JOIN." src="assets/readme/hero-en.svg" /></a>
+<a href="https://8323rr4.github.io/vegapunk/"><img width="100%" alt="Vegapunk doesn't guess. It knows. Ask in Portuguese and get T-SQL with your database’s real names. In the animation, a request sweeps the map of the fictional test database (192 tables, 246 links), highlights F_FUNCIONARIO and F_CARGO and stamps the proven JOIN." src="assets/readme/hero-en.svg" /></a>
 
 <p align="center">
-  <a href="https://tiagocardosobezerra.github.io/vegapunk/"><strong>Project site</strong></a> (Portuguese) ·
-  <a href="https://tiagocardosobezerra.github.io/vegapunk/#laboratorio"><strong>See the lab</strong></a> ·
+  <a href="https://8323rr4.github.io/vegapunk/"><strong>Project site</strong></a> (Portuguese) ·
+  <a href="https://8323rr4.github.io/vegapunk/#laboratorio"><strong>See the lab</strong></a> ·
   <a href="#get-started-in-3-steps"><strong>Install</strong></a> ·
   <a href="#results"><strong>Results</strong></a>
 </p>
@@ -46,7 +46,7 @@ those names only:
 
 <img width="100%" alt="Lab: real (trimmed) Stella output on the fictional test database. Request (in Portuguese): reason each employee was let go. Search ranks the tables, detail returns the cards and the path F_FUNCIONARIO, F_DESLIGAMENTO, F_MOTIVO_DESLIGAMENTO, and step 3 shows an example SQL written with those names only." src="assets/readme/demo-en.svg" />
 
-<p align="center"><sub>Real Stella output (trimmed) on "Sistema Aurora", the 100% fictional database that ships with the tests; the step 3 SQL is an example. <a href="https://tiagocardosobezerra.github.io/vegapunk/#laboratorio">See all six requests on the site</a>, including the one left without SQL for lack of proof.</sub></p>
+<p align="center"><sub>Real Stella output (trimmed) on "Sistema Aurora", the 100% fictional database that ships with the tests; the step 3 SQL is an example. <a href="https://8323rr4.github.io/vegapunk/#laboratorio">See all six requests on the site</a>, including the one left without SQL for lack of proof.</sub></p>
 
 ## What it does for you
 
@@ -97,11 +97,11 @@ You need Python 3.8+ (standard library only, nothing to install) and `sqlcmd` or
 For all projects:
 
 ```bash
-git clone https://github.com/tiagocardosobezerra/vegapunk.git ~/.claude/skills/vegapunk
+git clone https://github.com/8323rr4/vegapunk.git ~/.claude/skills/vegapunk
 ```
 
 ```powershell
-git clone https://github.com/tiagocardosobezerra/vegapunk.git $HOME\.claude\skills\vegapunk
+git clone https://github.com/8323rr4/vegapunk.git $HOME\.claude\skills\vegapunk
 ```
 
 For the current project only, change the destination to `.claude/skills/vegapunk`.
@@ -259,7 +259,7 @@ vegapunk/
 
 ## Credits
 
-**Creator:** Tiago Cardoso Bezerra | [tiagocardosobezerra](https://github.com/tiagocardosobezerra)
+**Creator:** Tiago Cardoso Bezerra | [8323rr4](https://github.com/8323rr4)
 
 Named after Vegapunk, the genius engineer from One Piece, a character known for mastering complex systems and sharing knowledge in a clear, accessible way.
 
@@ -280,7 +280,7 @@ MIT License, see [LICENSE](LICENSE) for details.
 
 ---
 
-<p align="center"><strong>Vegapunk</strong> doesn't guess. It knows.<br/><sub><a href="https://tiagocardosobezerra.github.io/vegapunk/">tiagocardosobezerra.github.io/vegapunk</a></sub></p>
+<p align="center"><strong>Vegapunk</strong> doesn't guess. It knows.<br/><sub><a href="https://8323rr4.github.io/vegapunk/">8323rr4.github.io/vegapunk</a></sub></p>
 
 ```
                                                                  ░█▒▒▓▓▓▓█                          

@@ -1,8 +1,8 @@
-<a href="https://tiagocardosobezerra.github.io/vegapunk/"><img width="100%" alt="Vegapunk: não adivinha, sabe. Pergunte em português e receba o T-SQL com os nomes reais do seu banco. Na animação, o pedido 'salário dos colaboradores por cargo' varre o mapa do banco fictício dos testes (192 tabelas, 246 ligações), destaca F_FUNCIONARIO e F_CARGO e carimba o JOIN provado." src="assets/readme/hero.svg" /></a>
+<a href="https://8323rr4.github.io/vegapunk/"><img width="100%" alt="Vegapunk: não adivinha, sabe. Pergunte em português e receba o T-SQL com os nomes reais do seu banco. Na animação, o pedido 'salário dos colaboradores por cargo' varre o mapa do banco fictício dos testes (192 tabelas, 246 ligações), destaca F_FUNCIONARIO e F_CARGO e carimba o JOIN provado." src="assets/readme/hero.svg" /></a>
 
 <p align="center">
-  <a href="https://tiagocardosobezerra.github.io/vegapunk/"><strong>Site do projeto</strong></a> ·
-  <a href="https://tiagocardosobezerra.github.io/vegapunk/#laboratorio"><strong>Ver o laboratório</strong></a> ·
+  <a href="https://8323rr4.github.io/vegapunk/"><strong>Site do projeto</strong></a> ·
+  <a href="https://8323rr4.github.io/vegapunk/#laboratorio"><strong>Ver o laboratório</strong></a> ·
   <a href="#comece-em-3-passos"><strong>Instalar</strong></a> ·
   <a href="#resultados"><strong>Resultados</strong></a>
 </p>
@@ -44,7 +44,7 @@ esses nomes:
 
 <img width="100%" alt="Laboratório: saída real (resumida) da Stella no banco fictício dos testes. Pedido: motivo do desligamento dos colaboradores. A busca ranqueia as tabelas, o detalhar devolve as fichas e o caminho F_FUNCIONARIO, F_DESLIGAMENTO, F_MOTIVO_DESLIGAMENTO, e o passo 3 mostra um SQL de exemplo escrito só com esses nomes." src="assets/readme/demo.svg" />
 
-<p align="center"><sub>Saída real da Stella (resumida) no "Sistema Aurora", o banco 100% fictício que vem nos testes; o SQL do passo 3 é exemplo. <a href="https://tiagocardosobezerra.github.io/vegapunk/#laboratorio">Veja os seis pedidos no site</a>, inclusive o que fica sem SQL por falta de prova.</sub></p>
+<p align="center"><sub>Saída real da Stella (resumida) no "Sistema Aurora", o banco 100% fictício que vem nos testes; o SQL do passo 3 é exemplo. <a href="https://8323rr4.github.io/vegapunk/#laboratorio">Veja os seis pedidos no site</a>, inclusive o que fica sem SQL por falta de prova.</sub></p>
 
 ## O que ele faz por você
 
@@ -95,11 +95,11 @@ Você precisa de Python 3.8+ (só a biblioteca padrão, nada para instalar) e do
 Para todos os projetos:
 
 ```bash
-git clone https://github.com/tiagocardosobezerra/vegapunk.git ~/.claude/skills/vegapunk
+git clone https://github.com/8323rr4/vegapunk.git ~/.claude/skills/vegapunk
 ```
 
 ```powershell
-git clone https://github.com/tiagocardosobezerra/vegapunk.git $HOME\.claude\skills\vegapunk
+git clone https://github.com/8323rr4/vegapunk.git $HOME\.claude\skills\vegapunk
 ```
 
 Só para o projeto atual, troque o destino por `.claude/skills/vegapunk`.
@@ -257,7 +257,7 @@ vegapunk/
 
 ## Créditos
 
-**Criador:** Tiago Cardoso Bezerra | [tiagocardosobezerra](https://github.com/tiagocardosobezerra)
+**Criador:** Tiago Cardoso Bezerra | [8323rr4](https://github.com/8323rr4)
 
 Batizado em homenagem a Vegapunk, o engenheiro genial de One Piece, personagem reconhecido por dominar sistemas complexos e compartilhar conhecimento de forma clara e acessível.
 
@@ -278,7 +278,7 @@ MIT License, veja [LICENSE](LICENSE) para detalhes.
 
 ---
 
-<p align="center"><strong>Vegapunk</strong>, não adivinha. sabe.<br/><sub><a href="https://tiagocardosobezerra.github.io/vegapunk/">tiagocardosobezerra.github.io/vegapunk</a></sub></p>
+<p align="center"><strong>Vegapunk</strong>, não adivinha. sabe.<br/><sub><a href="https://8323rr4.github.io/vegapunk/">8323rr4.github.io/vegapunk</a></sub></p>
 
 ```
                                                                  ░█▒▒▓▓▓▓█                          
