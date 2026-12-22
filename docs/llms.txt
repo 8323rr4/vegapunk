@@ -1,0 +1,22 @@
+# Vegapunk
+
+> Skill gratuita e de código aberto do Claude Code para Microsoft SQL Server. A pessoa pergunta em português e recebe o T-SQL com as tabelas, as colunas e os JOINs que existem de verdade no banco dela, mesmo quando as tabelas têm nome em código, como T000123.
+
+O Vegapunk consulta um mapa da estrutura do banco, guardado no computador da pessoa, antes de escrever qualquer consulta. Foi criado pelo Bezerra (8323rr4).
+
+- Só estrutura, nunca dados: entram no mapa nomes, descrições, tipos, chaves e ligações. Nenhuma linha de cadastro entra.
+- JOIN só com prova: a ligação vem da constraint do banco, do dicionário do sistema ou da chave da tabela mãe. Sem prova, ele pergunta.
+- Fórmulas: cria, corrige e explica usando só funções documentadas.
+- Requisitos: Claude Code, Python 3.8 ou mais novo (sem dependências) e SQL Server de 2016 a 2022.
+
+Limites: ele não executa nada no banco, atende só SQL Server, foi pensado para o português e depende da qualidade das descrições das colunas.
+
+## Links principais
+
+- [Página do projeto](https://8323rr4.github.io/vegapunk/): apresentação completa
+- [Guia de instalação](https://github.com/8323rr4/vegapunk/blob/main/COMO-INSTALAR.md): passo a passo
+- [Código no GitHub](https://github.com/8323rr4/vegapunk): repositório, com licença MIT
+- [README](https://github.com/8323rr4/vegapunk/blob/main/README.md): documentação em português
+- [README em inglês](https://github.com/8323rr4/vegapunk/blob/main/README.en.md): documentação em inglês
+
+O nome é uma homenagem ao personagem de One Piece. Projeto independente, sem ligação com os detentores da obra.
